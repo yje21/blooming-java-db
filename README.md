@@ -126,11 +126,14 @@ Konstanta `JEDA_SIMULASI_MS` (600 ms) menambah jeda buatan agar tulisan "Saving.
 ### Tab Data Bunga (data dari database)
 ![Data Bunga](screenshot-1-data-bunga.png)
 
+### Status "Saving..." saat proses berjalan (tombol nonaktif)
+![Saving](screenshot-2-saving.png)
+
 ### Tab Kasir dengan keranjang
-![Kasir](screenshot-2-kasir.png)
+![Kasir](screenshot-3-kasir.png)
 
 ### Struk setelah checkout
-![Struk](screenshot-3-strukk.png)
+![Struk](screenshot-4-strukk.png)
 
 ### Data di database setelah checkout (tabel pesanan / detail_pesanan)
-![Database](screenshot-4-database.png)
+![Database](screenshot-5-database.png)
